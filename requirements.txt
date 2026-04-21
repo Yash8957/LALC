@@ -1,8 +1,11 @@
 flask
 flask-cors
-pandas
 joblib
-xgboost
 pdfplumber
 requests
-scikit-learn
+# Use the core version of XGBoost which is smaller
+xgboost
+# Use the base scikit-learn without extra dependencies
+scikit-learn==1.3.2 
+# Use a specific, smaller version of pandas
+pandas==2.0.3
