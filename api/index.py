@@ -7,7 +7,12 @@ import requests
 import json
 import os
 import re
+import gc
 
+@app.after_request
+def after_request(response):
+    gc.collect() # Force garbage collection to free up space
+    return response
 app = Flask(__name__)
 CORS(app)
 
