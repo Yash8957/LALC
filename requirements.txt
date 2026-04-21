@@ -1,0 +1,8 @@
+flask
+flask-cors
+pandas
+joblib
+xgboost
+pdfplumber
+requests
+scikit-learn
