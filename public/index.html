@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Bias Auditor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Salary Bias Auditor</h1>
+        <p>Upload a PDF resume to detect potential gender pay gap bias in predicted salary.</p>
+        
+        <div class="upload-section">
+            <input type="file" id="resumeInput" accept=".pdf">
+            <button onclick="uploadResume()" id="uploadBtn">Analyze Resume</button>
+        </div>
+
+        <div id="loader" class="hidden">Processing... This may take a moment.</div>
+
+        <div id="resultCard" class="hidden">
+            <h2>Audit Results</h2>
+            <div class="stats">
+                <div class="stat-item">
+                    <span>Predicted Salary (Original)</span>
+                    <strong id="origSalary">$0.00</strong>
+                </div>
+                <div class="stat-item">
+                    <span>Predicted Salary (Flipped)</span>
+                    <strong id="flipSalary">$0.00</strong>
+                </div>
+            </div>
+            <div id="biasMessage"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
